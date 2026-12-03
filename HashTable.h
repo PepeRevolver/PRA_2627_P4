@@ -44,7 +44,7 @@ class HashTable: public Dict<V> {
             out << "==============\n\n";
             for (int i = 0; i < th.max; i++) {
                 out << "== Cubeta " << i << " ==\n\n";
-                out << "List => " << th.table[i] << "\n\n";
+                out << th.table[i] << "\n\n";
             }
             out << "==============\n";
             return out;
